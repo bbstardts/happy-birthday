@@ -1,0 +1,730 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8" />
+ <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+ <title>Happy Birthday ❤</title>
+ <!-- ■ Separate CSS -->
+ <link rel="stylesheet" href="style.css">
+</head>
+<body>
+ <!-- ■ Background FX layers -->
+ <div class="ribbons" aria-hidden="true"></div>
+ <div class="sparkles" aria-hidden="true"></div>
+ <div class="balloons" aria-hidden="true"></div>
+ <!-- ■ Confetti Canvas (JS will control it) -->
+ <canvas id="confetti"></canvas>
+ <header>
+ <div class="topbar">
+ <div class="badge">
+ <span class="pulseHeart">💖</span>
+ <span id="badgeText">Birthday Mode: ON</span>
+ <span class="pill" id="datePill">28 Feb</span>
+ </div>
+ <div class="pill">Made by <span id="makerName">Bbstar</span> 😤</div>
+ </div>
+ </header>
+ <main>
+ <section class="hero">
+ <div class="card">
+ <div class="inner">
+ <h1 class="title">Happy Birthday, <span id="girlName">My Love</span> ■■</h1>
+ <p class="subtitle" id="heroText">
+ I built this small website just to make you smile today.
+ No stress. Just vibes. Just love. Just us. ❤
+ </p>
+ <div class="glowline"></div>
+ <div class="chips">
+ <span class="chip">Cute</span>
+ <span class="chip">Funny</span>
+ <span class="chip">Memories</span>
+ <span class="chip">Surprise</span>
+ </div>
+ <div class="ctaRow">
+ <button class="primary" id="btnConfetti">Tap for Confetti 🎉</button>
+ <button class="btn" id="btnMemory">Show Funny Memory 😂</button>
+ <button class="btn mini" id="btnMusic">Play Music 🎵</button>
+ </div>
+ <p class="subtitle" style="margin-top:10px;">
+ Tip: Give her your phone. Tell her “press the buttons”. 😁
+ </p>
+ </div>
+ </div>
+ <div class="mainMessageContainer">
+ <button class="good mainRevealBtn" id="btnReveal">
+ 💌 Open My Main Message 💌
+ </button>
+ </div>
+ <div class="card">
+ <div class="photoWrap">
+ <div class="ring" aria-hidden="true">
+ <div class="avatar">
+ <!-- Replace this image with her own photo -->
+ <img id="heroPhoto"
+ src="image/shot.jpg"
+ alt="Her photo">
+ </div>
+ </div>
+ </div>
+ </div>
+ </section>
+ <section class="sections">
+  <!-- FUNNY MEMORIES -->
+ <div class="card">
+ <div class="inner">
+ <div class="sectionTitle">
+ <span>🤣 Funny Memories</span>
+ <span class="pill">Tap any</span>
+ </div>
+ <div class="memList" id="memList">
+ <div class="mem"
+ data-title="The first 'fight' we did 😂"
+ data-body="We argued over something small, then you still came to hug me. I knew you were my person.">
+ <div class="emoji">😂</div>
+ <div>
+ <h4>The first &quot;fight&quot; we did</h4>
+ <p>We argued, but you still hugged me… 🫠</p>
+ </div>
+ </div>
+ <div class="mem"
+ data-title="Your ‘give me food’ face 🫠"
+ data-body="Anytime you're hungry your face becomes serious like a boss. I can't even argue. I just cook.">
+ <div class="emoji">😭</div>
+ <div>
+ <h4>Your “give me food” face</h4>
+ <p>That look is a direct order.🥹 </p>
+ </div>
+ </div>
+ <div class="mem"
+ data-title="That day you embarrassed me ■■■■■"
+ data-body="You shouted my name outside and I was forming 'hard guy'. Please… never stop. I love you.">
+ <div class="emoji">🙆🏽‍♂🥹</div>
+ <div>
+ <h4>That day you embarrassed me🙆🏽‍♂️</h4>
+ <p>I was forming big man. You exposed me. 🙆🏽‍♂️</p>
+ </div>
+ </div>
+ <div class="mem"
+ data-title="Our random laughter 🥹"
+ data-body="The best part of us is how we laugh like kids over nonsense. That’s my favorite thing.">
+ <div class="emoji">🥹</div>
+ <div>
+ <h4>Our random laughter</h4>
+ <p>We laugh over nonsense like kids. 🥹</p>
+ </div>
+ </div>
+ </div>
+ </div>
+ </div>
+ <!-- OUR PICS + OUR MEMORIES UNDER IT -->
+ <div class="card">
+ <div class="inner">
+ <div class="ourPicTitle">
+ 📸 Our pics
+ </div>
+ <div class="gallery">
+ <div class="g"><img src="image/neat.jpg" alt="pic 1"></div>
+ <div class="g"><img src="image/school.jpg" alt="pic 2"></div>
+ <div class="g"><img src="image/pic2.jpg" alt="pic 3"></div>
+ <div class="g"><img src="image/house1.jpg" alt="pic 4"></div>
+ <div class="g"><img src="image/neat1.jpg" alt="pic 5"></div>
+ <div class="g"><img src="image/house2.jpg" alt="pic 6"></div>
+ </div>
+ <!-- ■ NEW SECTION: OUR MEMORIES (image + video) -->
+ <div class="glowline"></div>
+ 
+ <!-- =========================
+ OUR MEMORIES (8 ITEMS)
+========================= -->
+<div class="glowline"></div>
+<div class="ourMemTitle">
+ 🎥 Our Memories
+</div>
+<div class="memoryGallery">
+ <!-- 1 -->
+ <div class="memoryCard">
+ <img src="image/shop1.jpg" alt="Memory 1">
+  </div>
+ <!-- 2 -->
+ <div class="memoryCard">
+  <video 
+ controls 
+ muted 
+ playsinline 
+ poster="image/video1.jpg">
+ <source src="video/video1.mp4" type="video/mp4">
+</video>
+ </div>
+ <!-- 3 -->
+ <div class="memoryCard">
+ <img src="image/road.jpg" alt="Memory 2">
+ </div>
+ <!-- 4 -->
+ <div class="memoryCard">
+ <video 
+ controls 
+ muted 
+ playsinline 
+ poster="image/video2.jpg">
+ <source src="video/video2.mp4" type="video/mp4">
+</video>
+ </div>
+ <!-- 5 -->
+ <div class="memoryCard">
+ <img src="image/shop.jpg" alt="Memory 3">
+ </div>
+ <!-- 6 -->
+ <div class="memoryCard">
+ <video 
+ controls 
+ muted 
+ playsinline 
+ poster="image/video3.jpg">
+ <source src="video/video3.mp4" type="video/mp4">
+</video>
+ </div>
+ <!-- 7 -->
+ <div class="memoryCard">
+ <img src="image/shop3.jpg" alt="Memory 4">
+ </div>
+ <!-- 8 -->
+ <div class="memoryCard">
+ <video 
+ controls 
+ muted 
+ playsinline 
+ poster="image/video4.jpg">
+ <source src="video/video4.mp4" type="video/mp4">
+</video>
+ </div>
+</div>
+ 
+ <p class="subtitle" style="margin-top:12px;">
+ Replace the photos/videos with your own files.
+ You can mix images and videos inside &quot;Our Memories&quot;.
+ </p>
+ </div>
+ </div>
+ </section>
+ <!-- =========================
+ ■ CAKE SURPRISE ADDED AT BOTTOM (WITH GIFT FIRST)
+ ========================= -->
+ <!-- Cake styles (kept inside this HTML so you don't edit style.css) -->
+ <style>
+ /* ===== Cake section wrapper (matches your Princess Blue theme) ===== */
+ .cakeSectionWrap{
+ margin-top: 18px;
+ padding: 0 18px 60px;
+ max-width: 980px;
+ margin-left: auto;
+ margin-right: auto;
+ position: relative;
+ z-index: 1;
+ }
+ .cakeCard{
+  background: linear-gradient(180deg, rgba(255,255,255,.72), rgba(255,255,255,.55));
+ border:1px solid rgba(30,50,110,.10);
+ border-radius: 26px;
+ box-shadow: 0 18px 55px rgba(30,50,110,.18);
+ overflow:hidden;
+ padding: 18px 18px 22px;
+ }
+ .cakeHeroTitle{
+ margin: 6px 0 4px;
+ text-align:center;
+ font-size: 32px;
+ font-weight: 900;
+ letter-spacing: .4px;
+ color: #1b2340;
+ }
+ .cakeHeroSub{
+ margin: 0 0 14px;
+ text-align:center;
+ color: #4c5c8a;
+ font-weight: 800;
+ }
+ /* ===== Gift intro ===== */
+ .surpriseIntro{
+ display:flex;
+ justify-content:center;
+ margin-top: 6px;
+ margin-bottom: 12px;
+ }
+ .surpriseText{
+ font-weight: 1000;
+ font-size: 18px;
+ padding: 12px 16px;
+ border-radius: 999px;
+ cursor: pointer;
+ user-select:none;
+ background: linear-gradient(90deg, rgba(77,163,255,.18), rgba(123,97,255,.16));
+ border:1px solid rgba(30,50,110,.10);
+ box-shadow: 0 10px 25px rgba(30,50,110,.12);
+ color: rgba(27,35,64,.88);
+ transition: transform .15s ease, filter .15s ease;
+ -webkit-tap-highlight-color: transparent;
+ }
+ .surpriseText:hover{ transform: translateY(-1px); filter: brightness(1.03); }
+ .surpriseText:active{ transform: translateY(0) scale(.98); }
+ .giftArea{
+ display:none;
+ justify-content:center;
+ margin: 8px 0 6px;
+ }
+ .giftArea.show{ display:flex; }
+ .giftBox{
+ width: min(260px, 80vw);
+ height: 220px;
+ position: relative;
+ cursor: pointer;
+ -webkit-tap-highlight-color: transparent;
+ }
+ .giftBase{
+ position:absolute;
+ bottom:0;
+ left:50%;
+ transform: translateX(-50%);
+ width: 100%;
+ height: 150px;
+ border-radius: 22px;
+ background: linear-gradient(180deg, rgba(77,163,255,.95), rgba(72,120,255,.78));
+ box-shadow: 0 18px 40px rgba(30,50,110,.18);
+ border:1px solid rgba(30,50,110,.10);
+ }
+ .giftLid{
+ position:absolute;
+ top: 35px;
+ left:50%;
+ transform: translateX(-50%);
+ width: 104%;
+ height: 70px;
+ border-radius: 22px;
+ background: linear-gradient(180deg, rgba(123,97,255,.85), rgba(86,214,255,.62));
+ box-shadow: 0 18px 40px rgba(30,50,110,.14);
+ border:1px solid rgba(30,50,110,.10);
+ transform-origin: 50% 90%;
+ transition: transform .45s cubic-bezier(.2,.9,.2,1);
+ }
+ .giftRibbonV{
+ position:absolute;
+ top: 35px;
+  left:50%;
+ transform: translateX(-50%);
+ width: 36px;
+ height: 185px;
+ border-radius: 18px;
+ background: linear-gradient(180deg, rgba(255,255,255,.85), rgba(255,255,255,.45));
+ opacity:.9;
+ border:1px solid rgba(30,50,110,.08);
+ }
+ .giftRibbonH{
+ position:absolute;
+ top: 86px;
+ left:50%;
+ transform: translateX(-50%);
+ width: 100%;
+ height: 34px;
+ border-radius: 18px;
+ background: linear-gradient(180deg, rgba(255,255,255,.85), rgba(255,255,255,.45));
+ opacity:.9;
+ border:1px solid rgba(30,50,110,.08);
+ }
+ .bow{
+ position:absolute;
+ top: 18px;
+ left:50%;
+ transform: translateX(-50%);
+ width: 110px;
+ height: 70px;
+ display:flex;
+ gap: 10px;
+ align-items:center;
+ justify-content:center;
+ }
+ .bow span{
+ width: 48px;
+ height: 42px;
+ border-radius: 999px 999px 999px 999px;
+ background: linear-gradient(180deg, rgba(255,255,255,.92), rgba(255,255,255,.55));
+ border: 1px solid rgba(30,50,110,.10);
+ box-shadow: 0 10px 20px rgba(30,50,110,.10);
+ }
+ .bow span:first-child{ transform: rotate(-18deg); }
+ .bow span:last-child{ transform: rotate(18deg); }
+ .giftHint{
+ text-align:center;
+ font-weight: 800;
+ color:#4c5c8a;
+ margin: 10px 0 0;
+ }
+ /* Open animation */
+ .giftBox.open .giftLid{
+ transform: translateX(-50%) rotate(-18deg) translateY(-18px);
+ }
+ /* ===== Cake + candles ===== */
+ .cakeWrap{
+ position: relative;
+ height: min(520px, 56vh);
+ display:grid;
+ place-items:center;
+ margin: 10px 0 8px;
+ display:none;
+ }
+ .cakeWrap.show{ display:grid; }
+ .candles{
+ position:absolute;
+ top: 18px;
+ width: min(520px, 92%);
+ display:flex;
+ justify-content: space-between;
+ gap: 10px;
+ padding: 0 28px;
+ z-index: 10;
+ }
+ .candle{
+ width: 46px;
+ height: 120px;
+ border: none;
+ cursor: pointer;
+ background: transparent;
+ position: relative;
+ outline: none;
+ padding: 0;
+ filter: drop-shadow(0 10px 18px rgba(30,50,110,.12));
+ -webkit-tap-highlight-color: transparent;
+ }
+  .candle::before{
+ content:"";
+ position:absolute;
+ left:50%;
+ bottom:0;
+ transform: translateX(-50%);
+ width: 22px;
+ height: 92px;
+ border-radius: 14px;
+ background:
+ linear-gradient(180deg, rgba(255,255,255,.95), rgba(255,255,255,.65)),
+ repeating-linear-gradient(90deg, rgba(77,163,255,.25) 0 6px, rgba(255,255,255,0) 6px 12px);
+ background-blend-mode: overlay;
+ border: 1px solid rgba(30,50,110,.10);
+ box-shadow: inset 0 10px 20px rgba(255,255,255,.6);
+ }
+ .wick{
+ position:absolute;
+ left:50%;
+ bottom: 92px;
+ transform: translateX(-50%);
+ width: 3px;
+ height: 12px;
+ border-radius: 99px;
+ background: rgba(27,35,64,.65);
+ pointer-events:none;
+ }
+ .flame{
+ position:absolute;
+ left:50%;
+ bottom: 106px;
+ transform: translateX(-50%);
+ width: 20px;
+ height: 28px;
+ border-radius: 999px;
+ background:
+ radial-gradient(circle at 40% 35%, rgba(255,255,255,.95) 0 18%, transparent 35%),
+ radial-gradient(circle at 55% 60%, rgba(255,230,120,.95) 0 40%, rgba(255,140,0,.65) 65%, rgba(255,80,0,.25) 100%);
+ box-shadow:
+ 0 0 22px rgba(255,180,40,.55),
+ 0 0 48px rgba(255,140,0,.28);
+ animation: flicker 1.15s infinite ease-in-out;
+ pointer-events:none;
+ }
+ @keyframes flicker{
+ 0%,100%{ transform: translateX(-50%) scale(1); }
+ 50%{ transform: translateX(-50%) scale(1.08) rotate(-2deg); }
+ }
+ .candle.is-off .flame{
+ opacity: 0;
+ transform: translateX(-50%) scale(.6);
+ animation: none;
+ }
+ .cake{
+ position: relative;
+ width: min(520px, 96%);
+ height: min(430px, 48vh);
+ display:grid;
+ place-items:end center;
+ }
+ .plate{
+ position:absolute;
+ bottom: 6px;
+ width: 92%;
+ height: 52px;
+ border-radius: 999px;
+ background:
+ radial-gradient(circle at 30% 30%, rgba(255,255,255,.85), transparent 45%),
+ linear-gradient(180deg, rgba(255,255,255,.92), rgba(210,225,255,.65));
+ border: 1px solid rgba(30,50,110,.10);
+ box-shadow: 0 18px 40px rgba(30,50,110,.12);
+ }
+ .shadow{
+ position:absolute;
+ bottom: 18px;
+ width: 70%;
+ height: 26px;
+ border-radius: 999px;
+ background: rgba(30,50,110,.18);
+ filter: blur(10px);
+ }
+ .tier{
+  position:absolute;
+ left:50%;
+ transform: translateX(-50%);
+ border-radius: 24px;
+ border: 1px solid rgba(30,50,110,.10);
+ box-shadow:
+ inset 0 14px 30px rgba(255,255,255,.65),
+ inset 0 -22px 34px rgba(30,50,110,.08),
+ 0 18px 40px rgba(30,50,110,.14);
+ overflow:hidden;
+ }
+ .tier1{
+ bottom: 36px;
+ width: 92%;
+ height: 160px;
+ border-radius: 30px;
+ background:
+ radial-gradient(circle at 25% 20%, rgba(255,255,255,.75), transparent 45%),
+ linear-gradient(180deg, rgba(77,163,255,.95), rgba(72,120,255,.78));
+ }
+ .tier2{
+ bottom: 140px;
+ width: 74%;
+ height: 132px;
+ background:
+ radial-gradient(circle at 25% 20%, rgba(255,255,255,.75), transparent 45%),
+ linear-gradient(180deg, rgba(86,214,255,.92), rgba(77,163,255,.72));
+ }
+ .tier3{
+ bottom: 238px;
+ width: 56%;
+ height: 110px;
+ background:
+ radial-gradient(circle at 25% 20%, rgba(255,255,255,.75), transparent 45%),
+ linear-gradient(180deg, rgba(123,97,255,.85), rgba(86,214,255,.62));
+ }
+ .drip{
+ position:absolute;
+ inset:0;
+ background:
+ radial-gradient(circle at 10% 0%, rgba(255,255,255,.95) 0 18%, transparent 22%),
+ radial-gradient(circle at 30% 0%, rgba(255,255,255,.95) 0 16%, transparent 20%),
+ radial-gradient(circle at 55% 0%, rgba(255,255,255,.95) 0 20%, transparent 24%),
+ radial-gradient(circle at 80% 0%, rgba(255,255,255,.95) 0 15%, transparent 19%);
+ opacity: .55;
+ filter: blur(.2px);
+ mask:
+ linear-gradient(#000 0 42%, transparent 62%),
+ radial-gradient(circle at 20% 45%, #000 0 16px, transparent 17px),
+ radial-gradient(circle at 55% 55%, #000 0 22px, transparent 23px),
+ radial-gradient(circle at 82% 48%, #000 0 18px, transparent 19px);
+ -webkit-mask-composite: source-in;
+ mask-composite: intersect;
+ }
+ .shine{
+ position:absolute;
+ top:-20%;
+ left:-30%;
+ width: 50%;
+ height: 160%;
+ transform: rotate(18deg);
+ background: linear-gradient(90deg, transparent, rgba(255,255,255,.55), transparent);
+ opacity:.7;
+ animation: shine 3.6s linear infinite;
+ }
+ @keyframes shine{
+ 0%{ transform: translateX(-30%) rotate(18deg); }
+ 100%{ transform: translateX(260%) rotate(18deg); }
+ }
+ /* Modal center (uses your existing .modal class name already, so we scope it) */
+ .cakeModal{
+ position:fixed;
+ inset:0;
+ display:none;
+ align-items:center;
+ justify-content:center;
+ background: rgba(0,0,0,.45);
+ backdrop-filter: blur(6px);
+ z-index: 80;
+ padding: 18px;
+ }
+ .cakeModal.show{ display:flex; }
+ .cakeModalCard{
+  width: min(520px, 100%);
+ background: rgba(255,255,255,.92);
+ border:1px solid rgba(30,50,110,.10);
+ border-radius: 26px;
+ box-shadow: 0 30px 80px rgba(30,50,110,.28);
+ overflow:hidden;
+ animation: popCake .22s ease;
+ }
+ @keyframes popCake{
+ from{ opacity:0; transform: scale(.92); }
+ to{ opacity:1; transform: scale(1); }
+ }
+ .cakeModalHead{
+ display:flex;
+ align-items:center;
+ justify-content:space-between;
+ gap:10px;
+ padding: 16px 16px 0;
+ }
+ .cakeModalHead h2{
+ margin:0;
+ font-size: 20px;
+ font-weight: 1000;
+ }
+ .cakeClose{
+ width:44px; height:44px;
+ border-radius: 14px;
+ border:1px solid rgba(30,50,110,.10);
+ background: rgba(255,255,255,.7);
+ font-size: 18px;
+ cursor:pointer;
+ }
+ .cakeModalText{
+ margin: 10px 16px 16px;
+ font-size: 18px;
+ font-weight: 900;
+ color: rgba(27,35,64,.85);
+ }
+ </style>
+ <div class="cakeSectionWrap" id="cakeSection">
+ <div class="cakeCard">
+ <div class="surpriseIntro">
+ <div class="surpriseText" id="surpriseText">✨ Tap me… I have a surprise for you ✨</div>
+ </div>
+ <div class="giftArea" id="giftArea">
+ <div class="giftBox" id="giftBox" aria-label="Gift box">
+ <div class="bow"><span></span><span></span></div>
+ <div class="giftLid"></div>
+ <div class="giftRibbonV"></div>
+ <div class="giftRibbonH"></div>
+ <div class="giftBase"></div>
+ </div>
+ </div>
+ <div class="giftHint" id="giftHint" style="display:none;">Tap the gift to open it 🎁</div>
+ <h2 class="cakeHeroTitle" style="margin-top:18px;">Blow the candles 🕯️</h2>
+ <p class="cakeHeroSub">Tap each candle flame. When all are off… your wish message appears ✨💖</p>
+ <div class="cakeWrap" id="cakeWrap" aria-label="Birthday cake with candles">
+ <div class="candles" role="group" aria-label="Candles">
+ <button class="candle" data-candle="1" aria-label="Candle 1"><span class="wick"></span><span class="flame" aria-hidden="true"></span></button>
+ <button class="candle" data-candle="2" aria-label="Candle 2"><span class="wick"></span><span class="flame" aria-hidden="true"></span></button>
+ <button class="candle" data-candle="3" aria-label="Candle 3"><span class="wick"></span><span class="flame" aria-hidden="true"></span></button>
+ <button class="candle" data-candle="4" aria-label="Candle 4"><span class="wick"></span><span class="flame" aria-hidden="true"></span></button>
+ <button class="candle" data-candle="5" aria-label="Candle 5"><span class="wick"></span><span class="flame" aria-hidden="true"></span></button>
+ </div>
+ <div class="cake" aria-hidden="true">
+ <div class="plate"></div>
+ <div class="tier tier3"><div class="drip"></div><div class="shine"></div></div>
+ <div class="tier tier2"><div class="drip"></div><div class="shine"></div></div>
+ <div class="tier tier1"><div class="drip"></div><div class="shine"></div></div>
+ <div class="shadow"></div>
+ </div>
+ </div>
+ </div>
+ </div>
+ <!-- Cake modal (separate class so it won't break your main modal) -->
+ <div class="cakeModal" id="cakeModal" aria-hidden="true">
+ <div class="cakeModalCard" role="dialog" aria-modal="true" aria-label="Birthday wish message">
+ <div class="cakeModalHead">
+ <h2>Happy Birthday to you my queen 👑✨💙</h2>
+ <button class="cakeClose" id="cakeClose" aria-label="Close">✕</button>
+ </div>
+ <p class="cakeModalText">Make a wish… and may everything your heart desires come true ✨💖</p>
+ </div>
+  
+ </div>
+ <script>
+ // =========================
+ // CAKE SURPRISE (Gift -> Cake -> Wish Modal)
+ // =========================
+ (function(){
+ const surpriseText = document.getElementById("surpriseText");
+ const giftArea = document.getElementById("giftArea");
+ const giftBox = document.getElementById("giftBox");
+ const giftHint = document.getElementById("giftHint");
+ const cakeWrap = document.getElementById("cakeWrap");
+ const cakeModal = document.getElementById("cakeModal");
+ const cakeClose = document.getElementById("cakeClose");
+ const candles = Array.from(document.querySelectorAll("#cakeSection .candle"));
+ // step 1: click text => show gift
+ surpriseText.addEventListener("click", () => {
+ giftArea.classList.add("show");
+ giftHint.style.display = "block";
+ surpriseText.textContent = "Tap the gift ✨";
+ });
+ // step 2: click gift => open + show cake
+ giftBox.addEventListener("click", () => {
+ giftBox.classList.add("open");
+ giftHint.textContent = "Now blow the candles 🕯️ (tap each flame)";
+ cakeWrap.classList.add("show");
+ });
+ function allOff(){
+ return candles.every(c => c.classList.contains("is-off"));
+ }
+ function showModal(){
+ cakeModal.classList.add("show");
+ cakeModal.setAttribute("aria-hidden","false");
+ }
+ function hideModal(){
+ cakeModal.classList.remove("show");
+ cakeModal.setAttribute("aria-hidden","true");
+ }
+ candles.forEach(btn => {
+ btn.addEventListener("click", () => {
+ btn.classList.add("is-off");
+ if(allOff()) showModal();
+ });
+ });
+ cakeClose.addEventListener("click", hideModal);
+ cakeModal.addEventListener("click", (e) => {
+ if(e.target === cakeModal) hideModal();
+ });
+ })();
+ </script>
+ </main>
+ <!-- MODAL -->
+ <div class="modal" id="modal">
+ <div class="sheet" role="dialog" aria-modal="true">
+ <div class="sheetHead">
+ <div class="badge" style="padding:9px 12px;">
+ <span>🎁</span><span id="modalTitle">Message</span>
+ </div>
+ <button class="x" id="closeModal" aria-label="Close" type="button">✕</button>
+ </div>
+ <div class="sheetBody">
+ <p class="bigMsg" id="modalBody">
+ You are the best thing that happened to me.
+ </p>
+ <div class="reveal" id="revealBox" style="display:none;">
+ <strong>My promise to you:</strong>
+ <div id="promiseText" class="subtitle" style="color:var(--muted);">
+ I will love you with actions, not just words. I will choose peace. I will choose you. ❤✨💖
+ </div>
+ <div class="glowline"></div>
+ <div class="subtitle" style="opacity:.95;">
+ Now come here… I want hug. ✨
+ </div>
+ </div>
+ <div class="ctaRow" style="margin-top:12px;">
+ <button class="primary" id="btnMoreConfetti" type="button">More Confetti 🕯️</button>
+ <button class="btn" id="btnSweet" type="button">Play Sweet Line ✨</button>
+ </div>
+  </div>
+ </div>
+ </div>
+ <div class="toast" id="toast">Saved ❤</div>
+ <audio id="music" src="music.mp3" preload="auto" loop></audio>
+ <!-- ■ Separate JS -->
+ <script src="java.js"></script>
+</body>
+</html>

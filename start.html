@@ -1,0 +1,37 @@
+<!-- save as: start.html  (THIS IS PAGE 1)
+     When she clicks "Let's Go", it goes to your main website file (index.html) -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css">
+  <title>Happy Birthday 💖</title>
+
+  <!-- Separate CSS + JS for this Page 1 -->
+  <link rel="stylesheet" href="start.css" />
+</head>
+<body>
+  
+  <!-- background confetti (JS will animate) -->
+  <canvas id="confetti"></canvas>
+ <div class="balloons"></div>
+  <main class="wrap">
+    <section class="card" role="dialog" aria-label="Birthday intro">
+      <h1 class="headline">
+        Happy Birthday,<br />
+        <span id="girlName">My Girl</span>!!
+      </h1>
+
+      <div class="icons" aria-hidden="true">🎉 🎂</div>
+
+      <!-- ✅ Change href if your main file name is different -->
+      <a class="btn" id="goBtn" href="html.html" aria-label="Go to surprise">
+        Let’s Go! ✨
+      </a>
+    </section>
+  </main>
+
+  <script src="start.js"></script>
+</body>
+</html>
